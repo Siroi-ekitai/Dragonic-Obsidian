@@ -273,15 +273,15 @@ local Library = {
     OriginalMinSize = Vector2.new(480, 360),
     MinSize = Vector2.new(480, 360),
     DPIScale = 1,
-    CornerRadius = 4,
+    CornerRadius = 7,
 
     --// Scheme \\--
     IsLightTheme = false,
     Scheme = {
         BackgroundColor = Color3.fromRGB(15, 15, 15),
         MainColor = Color3.fromRGB(25, 25, 25),
-        AccentColor = Color3.fromRGB(190, 96, 28), -- dark orange accent / active outlines
-        OutlineColor = Color3.fromRGB(145, 73, 20), -- dark orange UI lines
+        AccentColor = Color3.fromRGB(170, 170, 170), -- light gray accent / active outlines
+        OutlineColor = Color3.fromRGB(135, 135, 135), -- light gray UI lines
         FontColor = Color3.new(1, 1, 1),
         Font = Font.fromEnum(Enum.Font.Code),
 
@@ -395,7 +395,7 @@ local Templates = {
         SearchbarSize = UDim2.fromScale(1, 1),
         GlobalSearch = false,
 
-        CornerRadius = 4,
+        CornerRadius = 7,
         NotifySide = "Right",
         ShowCustomCursor = true,
 
