@@ -280,8 +280,8 @@ local Library = {
     Scheme = {
         BackgroundColor = Color3.fromRGB(15, 15, 15),
         MainColor = Color3.fromRGB(25, 25, 25),
-        AccentColor = Color3.fromRGB(170, 170, 170), -- light gray accent / active outlines
-        OutlineColor = Color3.fromRGB(135, 135, 135), -- light gray UI lines
+        AccentColor = Color3.fromRGB(112, 112, 112), -- dark gray accent / active outlines
+        OutlineColor = Color3.fromRGB(88, 88, 88), -- dark gray UI lines
         FontColor = Color3.new(1, 1, 1),
         Font = Font.fromEnum(Enum.Font.Code),
 
@@ -1771,6 +1771,12 @@ local function New(ClassName: string, Properties: { [string]: any }): any
     end
 
     FillInstance(Properties, Instance)
+
+    -- Keep UI outlines semi-transparent by default.
+    if Instance:IsA("UIStroke") then
+        Instance.Transparency = 0.5
+    end
+
     return Instance
 end
 
